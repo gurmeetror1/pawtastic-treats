@@ -1,0 +1,16 @@
+.products-page {
+  background-color: rgba(255, 250, 245, 0.92);
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.products-page h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-result-text {
+  text-align: center;
+  margin-bottom: 20px;
+}
